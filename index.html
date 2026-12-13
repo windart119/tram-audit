@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRAM Audit 審核工具（網頁版）</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#1f2937;--muted:#5b6776;--primary:#2f6fd6;--primary-dark:#2358ad;--line:#d9e1ec;--info:#2358ad;--info-bg:#eaf1fc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans CJK TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:16px;line-height:1.55}
+header{background:linear-gradient(135deg,#1e3a8a,#2f6fd6);color:#fff;padding:22px 16px}
+header .wrap{max-width:960px;margin:0 auto}
+header h1{margin:0;font-size:26px}
+header p{margin:6px 0 0;opacity:.95}
+main{max-width:960px;margin:0 auto;padding:16px 16px 48px}
+main .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 2px 8px rgba(30,60,110,.06)}
+.card h2{margin:0 0 12px;font-size:20px}
+.hint{color:var(--muted);font-size:14px;margin:0 0 12px}
+.row{display:grid;grid-template-columns:160px 1fr auto;gap:10px;align-items:center;margin:10px 0}
+.row .name{font-size:14px;word-break:break-all}
+.muted{color:var(--muted)}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 14px;cursor:pointer}
+button.pri{background:var(--primary);color:#fff;border-color:var(--primary);font-weight:700}
+button.pri:hover{background:var(--primary-dark)}
+button.pri:disabled{opacity:.55;cursor:not-allowed}
+ul.files{margin:8px 0 0;padding-left:20px;max-height:140px;overflow:auto}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.info{background:var(--info-bg);color:var(--info);border-radius:10px;padding:10px 12px;font-size:14px}
+#status{margin-top:10px;color:var(--muted);font-size:14px}
+#summary{white-space:pre-wrap;background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:12px;min-height:160px;font-size:14px}
+.hidden-input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+footer{max-width:960px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:13px}
+@media (max-width:700px){.row{grid-template-columns:1fr;gap:4px}}
+</style></head><body>
+<header><div class="wrap"><h1>TRAM Audit 審核工具</h1>
+<p>審核承辦商 tree risk assessment：Inventory、相片、Form 1、Form 2。檔案只在你嘅瀏覽器處理，唔會上傳。</p></div></header>
+<main>
+<section class="card"><h2>1. 選擇提交檔案</h2>
+<p class="hint">可以一次揀成個提交資料夾（Chrome／Edge 支援），程式會自動搵 Inventory Excel、Form 1、Form 2 PDF 同相片；亦可以逐項揀。</p>
+<div class="row"><label>提交資料夾</label><span class="name muted" id="folderHint">用資料夾可自動偵測全部檔案</span><button type="button" id="btnFolder">選擇資料夾…</button></div>
+<div class="row"><label>Inventory Excel</label><span class="name" id="invName">（未選）</span><button type="button" id="btnInv">選擇…</button></div>
+<div class="row"><label>Form 1 PDF</label><span class="name" id="form1Name">（未選）</span><button type="button" id="btnForm1">選擇…</button></div>
+<div class="row"><label>相片資料夾（可選）</label><span class="name" id="photosName">（未選／可選）</span><button type="button" id="btnPhotos">選擇…</button></div>
+<div><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><strong>Form 2 PDF（可多份）</strong><span class="actions"><button type="button" id="btnForm2">加入 Form 2…</button><button type="button" id="btnClearForm2">清空 Form 2</button></span></div><ul class="files" id="form2List"></ul></div>
+<input class="hidden-input" id="folderInput" type="file" webkitdirectory multiple>
+<input class="hidden-input" id="invInput" type="file" accept=".xlsx,.xlsm,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
+<input class="hidden-input" id="form1Input" type="file" accept=".pdf,application/pdf">
+<input class="hidden-input" id="form2Input" type="file" accept=".pdf,application/pdf" multiple>
+<input class="hidden-input" id="photosInput" type="file" accept="image/*" webkitdirectory multiple>
+</section>
+<section class="card"><h2>2. 開始審核</h2>
+<p class="hint">按下面按鈕後，程式會喺瀏覽器內完成審核，並自動下載 Excel 報告（格式同桌面版）。原始檔唔會被改動。</p>
+<div class="actions"><button type="button" class="pri" id="btnRun">開始審核並下載 Excel</button></div>
+<div id="status"></div></section>
+<section class="card"><h2>3. 結果摘要</h2><div id="summary" class="muted">尚未審核。</div></section>
+<section class="card info"><strong>檢查範圍（四部分）</strong><ol style="margin:8px 0 0;padding-left:20px">
+<li>Inventory Excel：樹種中英對照、大樹分流、status、Form2 remedial、yellow reinspection、預計完成日期</li>
+<li>相片紀錄：F1／F2／F3（如有標籤），否則用 Form1 Overview 交叉核對</li>
+<li>Form 1：Executive Summary／樹種分布對照 inventory</li>
+<li>Form 2：對照 inventory、occupancy、條件剔選與相片、風險欄位，以及巡查人員時間表與間隔</li>
+</ol></section></main>
+<footer>網頁版 TRAM Audit · 靜態 GitHub Pages · 原始碼與說明見 README.md</footer>
+<script src="vendor/xlsx.full.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body></html>

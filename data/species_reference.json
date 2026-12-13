@@ -1,0 +1,1988 @@
+[
+  {
+    "key": "acacia auriculiformis",
+    "scientific": "Acacia auriculiformis",
+    "chinese": [
+      "大葉相思",
+      "耳果相思",
+      "耳果相思(耳葉相思)",
+      "耳葉相思"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "acacia confusa",
+    "scientific": "Acacia confusa",
+    "chinese": [
+      "台灣柳",
+      "台灣相思",
+      "相思仔",
+      "相思樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "acacia mangium",
+    "scientific": "Acacia mangium",
+    "chinese": [
+      "大葉相思",
+      "大葉相思(馬占相思)",
+      "馬占相思"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "acer tutcheri",
+    "scientific": "Acer tutcheri",
+    "chinese": [
+      "嶺南槭"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "adenanthera microsperma",
+    "scientific": "Adenanthera microsperma",
+    "chinese": [
+      "孔雀豆",
+      "海紅豆",
+      "相思格"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ailanthus fordii",
+    "scientific": "Ailanthus fordii",
+    "chinese": [
+      "常綠臭椿",
+      "福氏臭椿"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "alangium chinense",
+    "scientific": "Alangium chinense",
+    "chinese": [
+      "八角楓"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "albizia julibrissin",
+    "scientific": "Albizia julibrissin",
+    "chinese": [
+      "合歡"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "albizia lebbeck",
+    "scientific": "Albizia lebbeck",
+    "chinese": [
+      "大葉合歡",
+      "闊莢合歡"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "aleurites moluccana",
+    "scientific": "Aleurites moluccana",
+    "chinese": [
+      "石栗"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "alstonia scholaris",
+    "scientific": "Alstonia scholaris",
+    "chinese": [
+      "燈架樹",
+      "糖膠樹",
+      "糖膠樹(黑板樹)",
+      "麵條樹",
+      "黑板樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "aquilaria sinensis",
+    "scientific": "Aquilaria sinensis",
+    "chinese": [
+      "土沉香",
+      "牙香樹",
+      "白木香"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "araucaria columnaris",
+    "scientific": "Araucaria columnaris",
+    "chinese": [
+      "柱狀南洋杉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "araucaria cunninghamii",
+    "scientific": "Araucaria cunninghamii",
+    "chinese": [
+      "南洋杉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "archontophoenix alexandrae",
+    "scientific": "Archontophoenix alexandrae",
+    "chinese": [
+      "亞力山大椰子",
+      "假檳榔"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ardisia quinquegona",
+    "scientific": "Ardisia quinquegona",
+    "chinese": [
+      "羅傘樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "areca catechu",
+    "scientific": "Areca catechu",
+    "chinese": [
+      "檳榔"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "areca triandra",
+    "scientific": "Areca triandra",
+    "chinese": [
+      "三藥檳榔"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "artocarpus heterophyllus",
+    "scientific": "Artocarpus heterophyllus",
+    "chinese": [
+      "木菠蘿",
+      "樹菠蘿",
+      "菠蘿蜜"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "artocarpus hypargyreus",
+    "scientific": "Artocarpus hypargyreus",
+    "chinese": [
+      "白桂木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "averrhoa carambola",
+    "scientific": "Averrhoa carambola",
+    "chinese": [
+      "五斂子",
+      "楊桃",
+      "洋挑"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bauhinia purpurea",
+    "scientific": "Bauhinia purpurea",
+    "chinese": [
+      "洋紫荊",
+      "紅花羊蹄甲",
+      "羊蹄甲"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bauhinia variegata",
+    "scientific": "Bauhinia variegata",
+    "chinese": [
+      "大白花",
+      "宮粉羊蹄甲",
+      "彎葉樹",
+      "洋紫荊",
+      "白花洋紫荊",
+      "白花羊蹄甲",
+      "羊蹄甲"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bauhinia x blakeana",
+    "scientific": "Bauhinia x blakeana",
+    "chinese": [
+      "洋紫荊",
+      "紅花羊蹄甲",
+      "豔紫荊"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bischofia javanica",
+    "scientific": "Bischofia javanica",
+    "chinese": [
+      "秋楓",
+      "茄苳"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bischofia polycarpa",
+    "scientific": "Bischofia polycarpa",
+    "chinese": [
+      "重陽木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bismarckia nobilis",
+    "scientific": "Bismarckia nobilis",
+    "chinese": [
+      "霸王棕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bombax ceiba",
+    "scientific": "Bombax ceiba",
+    "chinese": [
+      "攀枝花",
+      "木棉",
+      "紅棉",
+      "英雄樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bougainvillea spectabilis",
+    "scientific": "Bougainvillea spectabilis",
+    "chinese": [
+      "光葉子花",
+      "光葉子花 (簕杜鵑)",
+      "簕杜鵑",
+      "葉子花、毛寶巾、簕杜鵑、九重葛"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "brachychiton acerifolius",
+    "scientific": "Brachychiton acerifolius",
+    "chinese": [
+      "槭葉蘋婆"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "bridelia tomentosa",
+    "scientific": "Bridelia tomentosa",
+    "chinese": [
+      "土蜜樹",
+      "逼迫仔"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "broussonetia papyrifera",
+    "scientific": "Broussonetia papyrifera",
+    "chinese": [
+      "構樹",
+      "鹿仔樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "callistemon rigidus",
+    "scientific": "Callistemon rigidus",
+    "chinese": [
+      "瓶子刷樹",
+      "紅千層",
+      "紅瓶子刷樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "callistemon viminalis",
+    "scientific": "Callistemon viminalis",
+    "chinese": [
+      "串錢柳",
+      "垂枝紅千層"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "camellia crapnelliana",
+    "scientific": "Camellia crapnelliana",
+    "chinese": [
+      "紅皮糙果茶、克氏茶、多苞糙果茶"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "camellia japonica",
+    "scientific": "Camellia japonica",
+    "chinese": [
+      "山茶、洋茶、茶花、晚山茶、耐冬、山椿、藪春、曼佗羅、野山茶"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cananga odorata",
+    "scientific": "Cananga odorata",
+    "chinese": [
+      "依蘭（依蘭香）、 香水樹、 依蘭依蘭"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "carica papaya",
+    "scientific": "Carica papaya",
+    "chinese": [
+      "番木瓜"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "caryota maxima",
+    "scientific": "Caryota maxima",
+    "chinese": [
+      "假桄榔",
+      "青棕",
+      "魚尾葵"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "caryota mitis",
+    "scientific": "Caryota mitis",
+    "chinese": [
+      "小魚尾葵",
+      "短穗魚尾葵",
+      "短穗魚尾葵(小魚尾葵)"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cassia fistula",
+    "scientific": "Cassia fistula",
+    "chinese": [
+      "波斯皂莢",
+      "牛角樹",
+      "臘腸樹",
+      "豬腸豆",
+      "阿勃勒"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "castanopsis fissa",
+    "scientific": "Castanopsis fissa",
+    "chinese": [
+      "裂斗錐栗",
+      "黧蒴錐"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "casuarina equisetifolia",
+    "scientific": "Casuarina equisetifolia",
+    "chinese": [
+      "木麻黃",
+      "牛尾松",
+      "馬尾樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ceiba pentandra",
+    "scientific": "Ceiba pentandra",
+    "chinese": [
+      "吉貝",
+      "美洲木棉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "celtis sinensis",
+    "scientific": "Celtis sinensis",
+    "chinese": [
+      "朴樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cerbera manghas",
+    "scientific": "Cerbera manghas",
+    "chinese": [
+      "海杧果"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "choerospondias axillaris",
+    "scientific": "Choerospondias axillaris",
+    "chinese": [
+      "南酸棗、酸棗、山棗、山棗子、棗子、山桉果、五眼果、五眼睛果、鼻子果、鼻涕果、花心木、醋酸果、棉麻樹、啃不死"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "chorisia speciosa",
+    "scientific": "Chorisia speciosa",
+    "chinese": [
+      "絲木棉",
+      "美人樹",
+      "美麗異木棉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "chukrasia tabularis",
+    "scientific": "Chukrasia tabularis",
+    "chinese": [
+      "麻楝"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cinnamomum burmannii",
+    "scientific": "Cinnamomum burmannii",
+    "chinese": [
+      "陰香",
+      "陰香、山肉桂"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cinnamomum camphora",
+    "scientific": "Cinnamomum camphora",
+    "chinese": [
+      "樟",
+      "樟樹",
+      "樟腦樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cinnamomum parthenoxylon",
+    "scientific": "Cinnamomum parthenoxylon",
+    "chinese": [
+      "黃樟",
+      "黃樟木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "citrus maxima",
+    "scientific": "Citrus maxima",
+    "chinese": [
+      "柚子"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "clausena lansium",
+    "scientific": "Clausena lansium",
+    "chinese": [
+      "黃皮",
+      "黃皮子",
+      "黃皮果"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cleistocalyx nervosum",
+    "scientific": "Cleistocalyx nervosum",
+    "chinese": [
+      "水榕",
+      "水翁",
+      "水翁蒲桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "corymbia citriodora",
+    "scientific": "Corymbia citriodora",
+    "chinese": [
+      "檸檬桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "corymbia torelliana",
+    "scientific": "Corymbia torelliana",
+    "chinese": [
+      "毛葉桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "crateva trifoliata",
+    "scientific": "Crateva trifoliata",
+    "chinese": [
+      "赤果魚木",
+      "鈍葉魚木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "crateva unilocularis",
+    "scientific": "Crateva unilocularis",
+    "chinese": [
+      "樹頭菜",
+      "樹頭菜(魚木)",
+      "魚木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "cratoxylum cochinchinense",
+    "scientific": "Cratoxylum cochinchinense",
+    "chinese": [
+      "鳥籠木",
+      "黃牛木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "dalbergia odorifera",
+    "scientific": "Dalbergia odorifera",
+    "chinese": [
+      "降香黃檀"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "delonix regia",
+    "scientific": "Delonix regia",
+    "chinese": [
+      "火樹",
+      "紅花楹",
+      "鳳凰木",
+      "鳳凰花"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "dillenia indica",
+    "scientific": "Dillenia indica",
+    "chinese": [
+      "五椏果",
+      "第倫桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "dimocarpus longan",
+    "scientific": "Dimocarpus longan",
+    "chinese": [
+      "圓眼",
+      "桂圓",
+      "龍眼"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "dracontomelon duperreanum",
+    "scientific": "Dracontomelon duperreanum",
+    "chinese": [
+      "人面子",
+      "銀蓮果"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "dypsis decaryi",
+    "scientific": "Dypsis decaryi",
+    "chinese": [
+      "三角椰子"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "dypsis lutescens",
+    "scientific": "Dypsis lutescens",
+    "chinese": [
+      "散尾葵"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ehretia acuminata",
+    "scientific": "Ehretia acuminata",
+    "chinese": [
+      "厚殼樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "elaeis guineensis",
+    "scientific": "Elaeis guineensis",
+    "chinese": [
+      "油棕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "elaeocarpus apiculatus",
+    "scientific": "Elaeocarpus apiculatus",
+    "chinese": [
+      "尖葉杜英",
+      "長芒杜英",
+      "長芒杜英(尖葉杜英)"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "elaeocarpus balansae",
+    "scientific": "Elaeocarpus balansae",
+    "chinese": [
+      "大葉杜英"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "elaeocarpus chinensis",
+    "scientific": "Elaeocarpus chinensis",
+    "chinese": [
+      "中華杜英、野杜英"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "elaeocarpus hainanensis",
+    "scientific": "Elaeocarpus hainanensis",
+    "chinese": [
+      "水石榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "elaeocarpus sylvestris",
+    "scientific": "Elaeocarpus sylvestris",
+    "chinese": [
+      "山杜英",
+      "羊仔樹",
+      "羊屎樹",
+      "膽八樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "eriobotrya japonica",
+    "scientific": "Eriobotrya japonica",
+    "chinese": [
+      "枇杷"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "erythrina crista-galli",
+    "scientific": "Erythrina crista-galli",
+    "chinese": [
+      "雞冠刺桐"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "erythrina variegata",
+    "scientific": "Erythrina variegata",
+    "chinese": [
+      "刺桐"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "eucalyptus camaldulensis",
+    "scientific": "Eucalyptus camaldulensis",
+    "chinese": [
+      "赤桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "eucalyptus exserta",
+    "scientific": "Eucalyptus exserta",
+    "chinese": [
+      "窿緣桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "eucalyptus robusta",
+    "scientific": "Eucalyptus robusta",
+    "chinese": [
+      "大葉桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "eucalyptus tereticornis",
+    "scientific": "Eucalyptus tereticornis",
+    "chinese": [
+      "細葉桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "eucalyptus torelliana",
+    "scientific": "Eucalyptus torelliana",
+    "chinese": [
+      "毛葉桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "eucalyptus urophylla",
+    "scientific": "Eucalyptus urophylla",
+    "chinese": [
+      "尾葉桉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "falcataria moluccana",
+    "scientific": "Falcataria moluccana",
+    "chinese": [
+      "南洋楹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus altissima",
+    "scientific": "Ficus altissima",
+    "chinese": [
+      "大青樹",
+      "萬年青",
+      "雞榕",
+      "高山榕",
+      "高山榕(雞榕)"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus benghalensis",
+    "scientific": "Ficus benghalensis",
+    "chinese": [
+      "印度榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus benjamina",
+    "scientific": "Ficus benjamina",
+    "chinese": [
+      "垂榕",
+      "垂葉榕",
+      "斑葉垂榕",
+      "白榕",
+      "花葉垂葉榕",
+      "花葉垂榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus benjamina var. variegata",
+    "scientific": "Ficus benjamina var. variegata",
+    "chinese": [
+      "花葉垂葉榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus binnendijkii",
+    "scientific": "Ficus binnendijkii",
+    "chinese": [
+      "阿里垂榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus elastica",
+    "scientific": "Ficus elastica",
+    "chinese": [
+      "印度榕",
+      "印度榕(印度橡樹)",
+      "印度橡樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus hispida",
+    "scientific": "Ficus hispida",
+    "chinese": [
+      "乳汁麻木",
+      "對葉榕",
+      "對葉榕(牛乳樹)",
+      "牛乳樹",
+      "牛奶子",
+      "豬母茶"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus lyrata",
+    "scientific": "Ficus lyrata",
+    "chinese": [
+      "大琴葉榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus microcarpa",
+    "scientific": "Ficus microcarpa",
+    "chinese": [
+      "榕樹",
+      "榕樹(細葉榕)",
+      "細葉榕",
+      "萬年青",
+      "黃榕",
+      "黃金榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus nervosa",
+    "scientific": "Ficus nervosa",
+    "chinese": [
+      "凸葉榕、九丁樹、大葉九重樹、豬麻榕樹、大葉九重吹、大葉九重榕、九重吹、破布、凸脈榕、顯脈榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus racemosa",
+    "scientific": "Ficus racemosa",
+    "chinese": [
+      "優曇華",
+      "聚果榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus religiosa",
+    "scientific": "Ficus religiosa",
+    "chinese": [
+      "印度波樹",
+      "印度菩提樹",
+      "思維樹",
+      "菩提樹",
+      "阿思多羅"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus rumphii",
+    "scientific": "Ficus rumphii",
+    "chinese": [
+      "假菩提樹",
+      "心葉榕",
+      "心葉榕(假菩提樹)"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus subpisocarpa",
+    "scientific": "Ficus subpisocarpa",
+    "chinese": [
+      "筆管榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus variegata",
+    "scientific": "Ficus variegata",
+    "chinese": [
+      "雜色榕",
+      "青果榕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ficus virens",
+    "scientific": "Ficus virens",
+    "chinese": [
+      "大葉榕",
+      "大葉榕(黃葛樹)",
+      "綠黃葛樹",
+      "黃桷樹",
+      "黃葛樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "garcinia subelliptica",
+    "scientific": "Garcinia subelliptica",
+    "chinese": [
+      "菲島福木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "grevillea banksii",
+    "scientific": "Grevillea banksii",
+    "chinese": [
+      "昆士蘭銀樺",
+      "紅花銀樺"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "grevillea robusta",
+    "scientific": "Grevillea robusta",
+    "chinese": [
+      "銀樺"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "heritiera littoralis",
+    "scientific": "Heritiera littoralis",
+    "chinese": [
+      "銀葉樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "heteropanax fragrans",
+    "scientific": "Heteropanax fragrans",
+    "chinese": [
+      "幌傘楓",
+      "火通木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "hibiscus tiliaceus",
+    "scientific": "Hibiscus tiliaceus",
+    "chinese": [
+      "桐花",
+      "海麻",
+      "萬年春",
+      "黃槿"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "hyophorbe lagenicaulis",
+    "scientific": "Hyophorbe lagenicaulis",
+    "chinese": [
+      "酒瓶椰子"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "hyophorbe verschaffeltii",
+    "scientific": "Hyophorbe verschaffeltii",
+    "chinese": [
+      "棍棒椰子"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ilex rotunda",
+    "scientific": "Ilex rotunda",
+    "chinese": [
+      "小果鐵冬青"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "jacaranda mimosifolia",
+    "scientific": "Jacaranda mimosifolia",
+    "chinese": [
+      "藍花楹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "juniperus chinensis",
+    "scientific": "Juniperus chinensis",
+    "chinese": [
+      "刺柏",
+      "圓柏",
+      "檜"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "juniperus chinensis 'kaizuca'",
+    "scientific": "Juniperus chinensis 'Kaizuca'",
+    "chinese": [
+      "龍柏"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "khaya senegalensis",
+    "scientific": "Khaya senegalensis",
+    "chinese": [
+      "仙加樹",
+      "塞內加爾楝",
+      "非洲桃花心木",
+      "非洲楝"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "kigelia africana",
+    "scientific": "Kigelia africana",
+    "chinese": [
+      "吊燈樹",
+      "吊瓜樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "koelreuteria bipinnata",
+    "scientific": "Koelreuteria bipinnata",
+    "chinese": [
+      "國慶花",
+      "複羽葉欒樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "lagerstroemia indica",
+    "scientific": "Lagerstroemia indica",
+    "chinese": [
+      "紫薇"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "lagerstroemia speciosa",
+    "scientific": "Lagerstroemia speciosa",
+    "chinese": [
+      "大花紫薇",
+      "大花紫薇(洋紫薇)",
+      "大葉紫薇",
+      "洋紫薇",
+      "百日紅"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "leucaena leucocephala",
+    "scientific": "Leucaena leucocephala",
+    "chinese": [
+      "銀合歡"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ligustrum liukiuense",
+    "scientific": "Ligustrum liukiuense",
+    "chinese": [
+      "台灣女貞",
+      "日本女貞",
+      "琉球女貞"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ligustrum sinense",
+    "scientific": "Ligustrum sinense",
+    "chinese": [
+      "小蠟樹",
+      "山指甲"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "liquidambar formosana",
+    "scientific": "Liquidambar formosana",
+    "chinese": [
+      "楓香",
+      "楓香樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "litchi chinensis",
+    "scientific": "Litchi chinensis",
+    "chinese": [
+      "荔枝"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "litsea glutinosa",
+    "scientific": "Litsea glutinosa",
+    "chinese": [
+      "油槁樹",
+      "潺槁木薑子",
+      "潺槁樹",
+      "膠樟"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "litsea monopetala",
+    "scientific": "Litsea monopetala",
+    "chinese": [
+      "假柿木薑子",
+      "假柿木薑子(假柿樹)",
+      "假柿樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "livistona chinensis",
+    "scientific": "Livistona chinensis",
+    "chinese": [
+      "葵樹",
+      "蒲葵"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "lophostemon confertus",
+    "scientific": "Lophostemon confertus",
+    "chinese": [
+      "紅膠木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "lysidice rhodostegia",
+    "scientific": "Lysidice rhodostegia",
+    "chinese": [
+      "儀花"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "macaranga tanariu",
+    "scientific": "Macaranga tanariu",
+    "chinese": [
+      "帳篷樹",
+      "流血桐",
+      "血桐"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "macaranga tanarius var. tomentosa",
+    "scientific": "Macaranga tanarius var. tomentosa",
+    "chinese": [
+      "血桐"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "machilus chekiangensis",
+    "scientific": "Machilus chekiangensis",
+    "chinese": [
+      "浙江潤楠",
+      "長序潤楠"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "machilus chinensis",
+    "scientific": "Machilus chinensis",
+    "chinese": [
+      "華潤楠",
+      "華潤楠(香港楠)",
+      "香港楠"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "machilus pauhoi",
+    "scientific": "Machilus pauhoi",
+    "chinese": [
+      "刨花潤楠"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "magnolia grandiflora",
+    "scientific": "Magnolia grandiflora",
+    "chinese": [
+      "廣玉蘭",
+      "洋玉蘭",
+      "荷花木蘭",
+      "荷花玉蘭",
+      "荷花玉蘭(洋玉蘭)"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "mallotus paniculatus",
+    "scientific": "Mallotus paniculatus",
+    "chinese": [
+      "力樹",
+      "白楸",
+      "白葉子",
+      "黃背桐"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "mangifera indica",
+    "scientific": "Mangifera indica",
+    "chinese": [
+      "杧果"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "markhamia stipulata",
+    "scientific": "Markhamia stipulata",
+    "chinese": [
+      "西南貓尾木",
+      "貓尾木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "melaleuca bracteata",
+    "scientific": "Melaleuca bracteata",
+    "chinese": [
+      "黃金香柳",
+      "黃金串錢柳"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "melaleuca cajuputi",
+    "scientific": "Melaleuca cajuputi",
+    "chinese": [
+      "白千層"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "melaleuca cajuputi subsp. cumingiana",
+    "scientific": "Melaleuca cajuputi subsp. cumingiana",
+    "chinese": [
+      "白千層"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "melia azedarach",
+    "scientific": "Melia azedarach",
+    "chinese": [
+      "森樹",
+      "楝",
+      "楝(苦楝)",
+      "紫花樹",
+      "苦楝"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "michelia champaca",
+    "scientific": "Michelia champaca",
+    "chinese": [
+      "黃蘭、黃玉蘭、黃緬桂"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "michelia chapensis",
+    "scientific": "Michelia chapensis",
+    "chinese": [
+      "景烈含笑",
+      "樂昌含笑",
+      "樂昌含笑(景烈含笑)"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "michelia figo",
+    "scientific": "Michelia figo",
+    "chinese": [
+      "含笑"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "michelia x alba",
+    "scientific": "Michelia x alba",
+    "chinese": [
+      "白玉蘭",
+      "白蘭",
+      "白蘭花"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "microcos nervosa",
+    "scientific": "Microcos nervosa",
+    "chinese": [
+      "布渣葉",
+      "破布葉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "morus alba",
+    "scientific": "Morus alba",
+    "chinese": [
+      "桑",
+      "桑樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "murraya paniculata",
+    "scientific": "Murraya paniculata",
+    "chinese": [
+      "九里香",
+      "千里香",
+      "月橘"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "nageia nagi",
+    "scientific": "Nageia nagi",
+    "chinese": [
+      "竹柏"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "nerium oleander",
+    "scientific": "Nerium oleander",
+    "chinese": [
+      "夾竹桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ormosia henryi",
+    "scientific": "Ormosia henryi",
+    "chinese": [
+      "花梨木、花櫚木、亨氏红豆"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ormosia pinnata",
+    "scientific": "Ormosia pinnata",
+    "chinese": [
+      "海南紅豆"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "osmanthus fragrans",
+    "scientific": "Osmanthus fragrans",
+    "chinese": [
+      "桂花、木犀"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "pachira glabra",
+    "scientific": "Pachira glabra",
+    "chinese": [
+      "瓜栗",
+      "發財樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "peltophorum pterocarpum",
+    "scientific": "Peltophorum pterocarpum",
+    "chinese": [
+      "盾柱木",
+      "盾柱木(雙翼豆)",
+      "閉筴木",
+      "雙翼豆"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "peltophorum tonkinense",
+    "scientific": "Peltophorum tonkinense",
+    "chinese": [
+      "油楠",
+      "銀珠"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "phoenix canariensis",
+    "scientific": "Phoenix canariensis",
+    "chinese": [
+      "加拿利海棗",
+      "加那利刺葵"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "phoenix dactylifera",
+    "scientific": "Phoenix dactylifera",
+    "chinese": [
+      "海棗"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "phoenix loureiroi",
+    "scientific": "Phoenix loureiroi",
+    "chinese": [
+      "刺葵",
+      "臺灣海棗"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "phoenix roebelenii",
+    "scientific": "Phoenix roebelenii",
+    "chinese": [
+      "日本葵",
+      "日本葵(軟葉刺葵)",
+      "江邊刺葵",
+      "軟葉刺葵"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "phoenix sylvestris",
+    "scientific": "Phoenix sylvestris",
+    "chinese": [
+      "林刺葵",
+      "銀海棗"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "pinus elliottii",
+    "scientific": "Pinus elliottii",
+    "chinese": [
+      "濕地松、愛氏松"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "pinus massoniana",
+    "scientific": "Pinus massoniana",
+    "chinese": [
+      "馬尾松"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "platycladus orientalis",
+    "scientific": "Platycladus orientalis",
+    "chinese": [
+      "側柏"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "plumeria rubra",
+    "scientific": "Plumeria rubra",
+    "chinese": [
+      "紅雞蛋花",
+      "雞蛋花",
+      "鹿角樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "plumeria rubra var. acutifolia",
+    "scientific": "Plumeria rubra var. acutifolia",
+    "chinese": [
+      "黃雞蛋花、緬梔、緬梔子"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "podocarpus macrophyllus",
+    "scientific": "Podocarpus macrophyllus",
+    "chinese": [
+      "羅漢松"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "polyspora axillaris",
+    "scientific": "Polyspora axillaris",
+    "chinese": [
+      "南投大頭茶",
+      "大頭茶"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "pongamia pinnata",
+    "scientific": "Pongamia pinnata",
+    "chinese": [
+      "水流豆",
+      "水黃皮",
+      "野豆"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "prunus campanulata",
+    "scientific": "Prunus campanulata",
+    "chinese": [
+      "山櫻",
+      "緋寒櫻",
+      "鐘花櫻桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "psidium cattleianum",
+    "scientific": "Psidium cattleianum",
+    "chinese": [
+      "草莓番石榴"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "psidium guajava",
+    "scientific": "Psidium guajava",
+    "chinese": [
+      "番石榴"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "pterocarpus indicus",
+    "scientific": "Pterocarpus indicus",
+    "chinese": [
+      "印度紫檀",
+      "牛血樹",
+      "紫檀",
+      "青龍木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ravenala madagascariensis",
+    "scientific": "Ravenala madagascariensis",
+    "chinese": [
+      "扇芭蕉",
+      "旅人蕉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "reevesia thyrsoidea",
+    "scientific": "Reevesia thyrsoidea",
+    "chinese": [
+      "兩廣梭羅",
+      "梭羅樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "rhodoleia championii",
+    "scientific": "Rhodoleia championii",
+    "chinese": [
+      "紅花荷、紅苞木、吊鐘王"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "roystonea regia",
+    "scientific": "Roystonea regia",
+    "chinese": [
+      "大王椰子",
+      "大王椰子(王棕)",
+      "王棕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "samanea saman",
+    "scientific": "Samanea saman",
+    "chinese": [
+      "雨樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "sapindus saponaria",
+    "scientific": "Sapindus saponaria",
+    "chinese": [
+      "木患子",
+      "無患子",
+      "肥皂果"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "sapium discolor",
+    "scientific": "Sapium discolor",
+    "chinese": [
+      "山烏桕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "sapium sebiferum",
+    "scientific": "Sapium sebiferum",
+    "chinese": [
+      "烏桕"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "saraca dives",
+    "scientific": "Saraca dives",
+    "chinese": [
+      "中國無憂花"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "schefflera actinophylla",
+    "scientific": "Schefflera actinophylla",
+    "chinese": [
+      "傘樹",
+      "澳洲鵝掌柴",
+      "輻葉鵝掌柴"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "schefflera heptaphylla",
+    "scientific": "Schefflera heptaphylla",
+    "chinese": [
+      "鴨腳木",
+      "鵝掌柴",
+      "鵝掌柴(鴨腳木)"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "schima superba",
+    "scientific": "Schima superba",
+    "chinese": [
+      "木荷",
+      "荷樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "senna siamea",
+    "scientific": "Senna siamea",
+    "chinese": [
+      "挨刀樹",
+      "鐵刀木",
+      "黑心樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "senna surattensis",
+    "scientific": "Senna surattensis",
+    "chinese": [
+      "黃槐",
+      "黃槐決明"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "spathodea campanulata",
+    "scientific": "Spathodea campanulata",
+    "chinese": [
+      "噴泉樹",
+      "火焰木",
+      "火焰樹",
+      "火燒花"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "spondias lakonensis",
+    "scientific": "Spondias lakonensis",
+    "chinese": [
+      "嶺南酸棗"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "sterculia lanceolata",
+    "scientific": "Sterculia lanceolata",
+    "chinese": [
+      "假蘋婆",
+      "賽蘋婆",
+      "雞冠木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "swietenia mahagoni",
+    "scientific": "Swietenia mahagoni",
+    "chinese": [
+      "小葉桃花心木",
+      "桃花心木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "syagrus romanzoffiana",
+    "scientific": "Syagrus romanzoffiana",
+    "chinese": [
+      "女王椰子",
+      "皇后葵",
+      "金山葵"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "syzygium cumini",
+    "scientific": "Syzygium cumini",
+    "chinese": [
+      "海南蒲桃",
+      "烏口樹",
+      "烏墨",
+      "肯氏蒲桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "syzygium hancei",
+    "scientific": "Syzygium hancei",
+    "chinese": [
+      "韓氏蒲桃、紅鱗蒲桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "syzygium jambos",
+    "scientific": "Syzygium jambos",
+    "chinese": [
+      "蒲桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "syzygium levinei",
+    "scientific": "Syzygium levinei",
+    "chinese": [
+      "山蒲桃",
+      "白車"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "syzygium samarangense",
+    "scientific": "Syzygium samarangense",
+    "chinese": [
+      "洋蒲桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "tabebuia argentea",
+    "scientific": "Tabebuia argentea",
+    "chinese": [
+      "銀鱗金鈴木",
+      "銀鱗風鈴木",
+      "黃金風鈴木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "tabebuia chrysantha",
+    "scientific": "Tabebuia chrysantha",
+    "chinese": [
+      "黃花風鈴木",
+      "黃鐘木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "tabebuia impetiginosa",
+    "scientific": "Tabebuia impetiginosa",
+    "chinese": [
+      "紫花風鈴木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "tabebuia pentaphylla",
+    "scientific": "Tabebuia pentaphylla",
+    "chinese": [
+      "洋紅風鈴木",
+      "洋紅風鈴木 (紅花風鈴木)",
+      "紅花風鈴木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "tabebuia rosea",
+    "scientific": "Tabebuia rosea",
+    "chinese": [
+      "洋紅風鈴木"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "tamarindus indica",
+    "scientific": "Tamarindus indica",
+    "chinese": [
+      "酸豆、酸梅、酸角、羅望子"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "taxodium distichum",
+    "scientific": "Taxodium distichum",
+    "chinese": [
+      "落羽杉"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "terminalia arjuna",
+    "scientific": "Terminalia arjuna",
+    "chinese": [
+      "阿江欖仁"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "terminalia catappa",
+    "scientific": "Terminalia catappa",
+    "chinese": [
+      "大葉欖仁",
+      "山枇杷樹",
+      "欖仁樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "terminalia mantaly",
+    "scientific": "Terminalia mantaly",
+    "chinese": [
+      "小葉欖仁",
+      "細葉欖仁",
+      "非洲欖仁"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "terminalia muelleri",
+    "scientific": "Terminalia muelleri",
+    "chinese": [
+      "澳洲欖仁"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "ternstroemia gymnanthera",
+    "scientific": "Ternstroemia gymnanthera",
+    "chinese": [
+      "厚皮香"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "thespesia populnea",
+    "scientific": "Thespesia populnea",
+    "chinese": [
+      "恆春黃槿、繖楊、桐棉、楊葉肖槿"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "thevetia peruviana",
+    "scientific": "Thevetia peruviana",
+    "chinese": [
+      "酒杯花",
+      "黃花夾竹桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "toona sinensis",
+    "scientific": "Toona sinensis",
+    "chinese": [
+      "香椿"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "trachycarpus fortunei",
+    "scientific": "Trachycarpus fortunei",
+    "chinese": [
+      "棕櫚"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "vernicia montana",
+    "scientific": "Vernicia montana",
+    "chinese": [
+      "千年桐",
+      "木油樹",
+      "皺桐"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "viburnum odoratissimum",
+    "scientific": "Viburnum odoratissimum",
+    "chinese": [
+      "山豬肉",
+      "早禾樹",
+      "極香莢蒾",
+      "珊瑚樹"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "washingtonia robusta",
+    "scientific": "Washingtonia robusta",
+    "chinese": [
+      "大絲葵",
+      "大絲葵(華盛頓葵)",
+      "華盛頓葵"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "wodyetia bifurcata",
+    "scientific": "Wodyetia bifurcata",
+    "chinese": [
+      "狐尾棕",
+      "狐尾棕 (狐尾椰子)",
+      "狐尾椰子"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "xanthostemon chrysanthus",
+    "scientific": "Xanthostemon chrysanthus",
+    "chinese": [
+      "金蒲桃"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "yulania liliiflora",
+    "scientific": "Yulania liliiflora",
+    "chinese": [
+      "紫玉蘭、辛夷、木筆"
+    ],
+    "aliases_sci": []
+  },
+  {
+    "key": "yulania x soulangeana",
+    "scientific": "Yulania x soulangeana",
+    "chinese": [
+      "二喬木蘭（紫玉蘭）"
+    ],
+    "aliases_sci": []
+  }
+]
