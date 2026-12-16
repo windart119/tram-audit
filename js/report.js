@@ -171,6 +171,22 @@ export function buildReportWorkbook(result) {
   }
   XLSX.utils.book_append_sheet(wb, sheetFromAoA("4d_巡查人員時間", s4d), "4d_巡查人員時間");
 
+  const s4e = [[
+    "PDF", "Tree No", "Dept. / Agency 部門 / 機構", "Inspection Officer 巡查人員", "Post 職位",
+    "Project / Contract No. 工程 / 合約編號", "File Ref. 檔案編號", "Date of Inspection 巡查日期",
+    "Time of Inspection 巡查時間", "Last Inspection Date 上次巡查日期",
+    "Inspection Time Spent 是次巡查所用時間", "Inspection Frequency 巡查週期",
+  ]];
+  const gi = result.form2_general_info || [];
+  for (const r of gi) {
+    s4e.push([
+      r.pdf, r.tree_no, r.dept_agency, r.officer, r.post, r.contract_no, r.file_ref,
+      r.date_inspection, r.time_inspection, r.last_inspection_date, r.time_spent, r.frequency,
+    ]);
+  }
+  if (!gi.length) s4e.push(["（未提供 Form 2，或未能解析任何 Form 2）"]);
+  XLSX.utils.book_append_sheet(wb, sheetFromAoA("4e_Form2_General_Information", s4e), "4e_Form2_General_Information");
+
   const satt = [["類別", "Tree No", "Reason", "Other reason"]];
   for (const t of inv.not_inspected) {
     satt.push(["未巡查", t.tree_no, t.not_inspected, t.not_inspected_other]);

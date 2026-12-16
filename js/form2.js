@@ -253,6 +253,102 @@ function parseMitigation(text) {
   return out;
 }
 
+/**
+ * Parse the "General Information 基本資料" section on Form 2 page 1.
+ * Works for pdftotext -layout text and for the browser pdf.js layout text
+ * (where values may sit on the line above their labels, and "Post" may be
+ * glued to the officer name). Any field that cannot be read is "".
+ */
+export function parseForm2GeneralInfo(text) {
+  text = String(text || "");
+  const page1 = text.split("\f")[0] || text;
+  let sec = page1;
+  const sm = page1.search(/General Information|基本資料/i);
+  if (sm >= 0) {
+    sec = page1.slice(sm);
+    const em = sec.search(/Tree Information|樹木資料/i);
+    if (em > 0) sec = sec.slice(0, em);
+  }
+  const clean = (v) => normSpace(v || "");
+  const dept = search(sec, [
+    /機構\s+(.+?)\s+(?:Inspection\s+Officer|巡查人員)/i,
+    /Dept\.?\s*\/\s*Agency\s+(.+?)\s+(?:Inspection\s+Officer|巡查人員)/i,
+  ]);
+  let officer = search(sec, [
+    /巡查人員\s+(.+?)\s*(?:Post\b|職位)/i,
+    /Inspection\s+Officer\s+(.+?)\s*(?:Post\b|職位)/i,
+  ]);
+  officer = clean(officer).replace(/\s*Post$/i, "").trim();
+  const post = search(sec, [/(?:Post\s*)?職位\s+([^\n]+)/i, /\bPost\s+([^\n]+)/i]);
+  const contract = search(sec, [
+    /合約編號\s+(.+?)\s+(?:File\s*Ref|檔案編號)/i,
+    /Contract\s*No\.?\s+(.+?)\s+(?:File\s*Ref|檔案編號)/i,
+  ]);
+  const fileRef = search(sec, [/檔案編號\s+(\S+)/i, /File\s*Ref\.?\s+(\S+)/i]);
+
+  // Inspection date/time: dd/mm/yyyy followed by hr and min (e.g. "14/11/2026  09  00").
+  let dateInsp = "";
+  let timeInsp = "";
+  let lastDate = "";
+  const dtm = sec.match(/(\d{1,2}\/\d{1,2}\/\d{4})\s+(\d{1,2})\s*[:：]?\s+(\d{2})(?!\d)/)
+    || sec.match(/(\d{1,2}\/\d{1,2}\/\d{4})\s+(\d{1,2}):(\d{2})(?!\d)/);
+  const dates = [...sec.matchAll(/\b(\d{1,2}\/\d{1,2}\/\d{4})\b/g)];
+  if (dtm) {
+    dateInsp = dtm[1];
+    timeInsp = String(parseInt(dtm[2], 10)).padStart(2, "0") + ":" + dtm[3];
+    const after = dates.filter((d) => d.index > dtm.index);
+    if (after.length) lastDate = after[0][1];
+  } else if (dates.length) {
+    dateInsp = dates[0][1];
+    if (dates.length > 1) lastDate = dates[1][1];
+  }
+
+  const timeSpent = search(sec, [
+    /所用時間\s+(\d+(?:\.\d+)?\s*(?:hrs?|hours?|分鐘|mins?))/i,
+    /Inspection\s+Time\s+Spent[^\n]*?(\d+(?:\.\d+)?\s*hrs?)/i,
+  ]);
+  const freq = search(sec, [
+    /巡查週期\s+(\d+(?:\.\d+)?\s*(?:months?|years?|weeks?|個月|年))/i,
+    /Inspection\s+Frequency[^\n]*?(\d+(?:\.\d+)?\s*(?:months?|years?|weeks?))/i,
+  ]);
+
+  // Dept. Tree ID from Tree Information (first tree id after the label).
+  const deptTreeId = search(page1, [
+    /Dept\.\s*Tree\s*ID[\s\S]{0,300}?\b([A-Z]{1,4}-T\d{3,5})\b/i,
+  ]);
+
+  return {
+    dept_tree_id: deptTreeId ? deptTreeId.toUpperCase() : "",
+    dept_agency: clean(dept),
+    officer,
+    post: clean(post),
+    contract_no: clean(contract),
+    file_ref: clean(fileRef),
+    date_inspection: dateInsp,
+    time_inspection: timeInsp,
+    last_inspection_date: lastDate,
+    time_spent: clean(timeSpent),
+    frequency: clean(freq),
+  };
+}
+
+/** One row per parsed Form 2, sorted by Tree No (then PDF name). */
+export function form2GeneralInfoRows(form2List) {
+  const rows = (form2List || []).map((f2) => {
+    const g = f2.general_info || parseForm2GeneralInfo(f2.text || "");
+    return {
+      pdf: f2.file_name || "",
+      tree_no: g.dept_tree_id || f2.tree_no || "",
+      ...g,
+    };
+  });
+  rows.sort((a, b) => {
+    const t = String(a.tree_no).localeCompare(String(b.tree_no), "en", { numeric: true });
+    return t !== 0 ? t : String(a.pdf).localeCompare(String(b.pdf));
+  });
+  return rows;
+}
+
 export function parseForm2FromText(text, fileName = "Form2.pdf") {
   const pages = text.split("\f");
 
@@ -335,6 +431,7 @@ export function parseForm2FromText(text, fileName = "Form2.pdf") {
     branch_checked: branch, trunk_checked: trunk, root_checked: root,
     crown_extra: crownExtra, other_observations: otherObs,
     photo_titles: titles, risk_rows: riskRows, mitigation_rows: mitigationRows,
+    general_info: parseForm2GeneralInfo(text),
     text,
   };
 }

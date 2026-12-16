@@ -1,7 +1,7 @@
 import { SpeciesReference } from "./species.js";
 import { loadInventoryFromWorkbook, auditInventory } from "./inventory.js";
 import { parseForm1FromText, compareForm1ToInventory } from "./form1.js";
-import { parseForm2FromText, auditForm2List } from "./form2.js";
+import { parseForm2FromText, auditForm2List, form2GeneralInfoRows } from "./form2.js";
 import { auditPhotos } from "./photos.js";
 import { detectInputs } from "./detect.js";
 import { buildReportWorkbook, workbookToArrayBuffer } from "./report.js";
@@ -89,6 +89,7 @@ export async function runAudit(opts) {
     form1_compare: form1Compare,
     form2_files: form2Files,
     form2_audit: form2Audit,
+    form2_general_info: form2GeneralInfoRows(form2Parsed),
     photo_folder: opts.photoFolderLabel || "",
     photo_audit: photoAudit,
     skipped,
